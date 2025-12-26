@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Anchor Tag Example</title>
+
+    
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eef2f3;
+            padding: 20px;
+        }
+
+        a {
+            color: blue;
+            font-size: 18px;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+            color: darkblue;
+        }
+
+        button {
+            margin-top: 15px;
+            padding: 8px 12px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>Purpose of &lt;a&gt; Tag</h2>
+
+    
+    <a href="https://www.google.com" target="_blank" id="myLink">
+        Visit Google
+    </a>
+
+    <br>
+
+    <button onclick="showInfo()">Explain Link</button>
+
+    
+    <script>
+        function showInfo() {
+            alert("The <a> tag creates a hyperlink using the href attribute.");
+        }
+    </script>
+
+</body>
+</html>

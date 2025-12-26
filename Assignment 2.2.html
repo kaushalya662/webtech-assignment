@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Responsive Layout</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #f2f2f2;
+    }
+
+    
+    header {
+        background: #283593;
+        color: white;
+        padding: 20px;
+        text-align: center;
+        font-size: 24px;
+    }
+
+    
+    .container {
+        display: flex;
+        min-height: 100vh;
+    }
+
+   
+    .sidebar {
+        background: #3949ab;
+        color: white;
+        width: 250px;
+        padding: 20px;
+    }
+
+    
+    .content {
+        flex: 1;
+        background: white;
+        padding: 20px;
+    }
+
+    
+    .sidebar.float {
+        float: none;
+        width: 100%;
+        clear: both;
+    }
+
+    .content.float {
+        float: none;
+        width: 100%;
+        clear: both;
+    }
+
+    
+    @media (max-width: 900px) {
+        .container {
+            display: block; 
+        }
+
+        .sidebar {
+            width: 100%;
+            float: left;
+        }
+
+        .content {
+            width: 100%;
+            float: left;
+        }
+
+        
+        .sidebar, .content {
+            float: left;
+            clear: both;
+        }
+    }
+</style>
+
+</head>
+<body>
+
+<header>
+    My Responsive Webpage
+</header>
+
+<div class="container">
+
+    <aside class="sidebar">
+        <h2>Sidebar</h2>
+        <p>Navigation links</p>
+        <ul>
+            <li>Home</li>
+            <li>Profile</li>
+            <li>Settings</li>
+        </ul>
+    </aside>
+
+    <main class="content">
+        <h2>Content Area</h2>
+        <p>
+            This is the main content section.  
+            Resize the window to see layout changes below 900px.
+        </p>
+        <p>
+            • Above 900px → Flexbox layout  
+            • Below 900px → Float + clear layout  
+        </p>
+    </main>
+
+</div>
+
+</body>
+</html>

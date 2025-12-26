@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Image Tag Example</title>
+
+    
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f8;
+            padding: 20px;
+        }
+
+        .image-box {
+            width: 300px;
+            background-color: white;
+            padding: 15px;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        img {
+            width: 200px;
+            border-radius: 8px;
+        }
+
+        button {
+            margin-top: 10px;
+            padding: 8px 14px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>Function of &lt;img&gt; Tag</h2>
+
+    <div class="image-box">
+        
+        <img src="https://via.placeholder.com/200" alt="Sample placeholder image" id="myImage">
+
+        <br>
+        <button onclick="showMessage()">Image Info</button>
+    </div>
+
+    
+    <script>
+        function showMessage() {
+            alert("The <img> tag displays images using src and alt attributes.");
+        }
+    </script>
+
+</body>
+</html>
+
